@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cuestionario de Física</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Cuestionario de Física - Nivel Secundario</h1>
+
+    <form id="quizForm">
+      <div class="question">
+        <label>1️⃣ ¿Cuál es la unidad de medida de la fuerza?</label>
+        <select name="fuerza" required>
+          <option value="">Seleccionar...</option>
+          <option value="Newton">Newton</option>
+          <option value="Joule">Joule</option>
+          <option value="Watt">Watt</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>2️⃣ ¿Qué magnitud representa la energía cinética?</label>
+        <select name="energia" required>
+          <option value="">Seleccionar...</option>
+          <option value="Movimiento">Movimiento</option>
+          <option value="Temperatura">Temperatura</option>
+          <option value="Masa">Masa</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>3️⃣ ¿Cuál de las siguientes opciones representa una ley de Newton?</label>
+        <select name="ley" required>
+          <option value="">Seleccionar...</option>
+          <option value="Inercia">Primera Ley (Inercia)</option>
+          <option value="Gravitacion">Ley de Gravitación Universal</option>
+          <option value="Calor">Ley del Calor</option>
+        </select>
+      </div>
+
+      <button type="submit">Enviar respuestas</button>
+    </form>
+
+    <div id="feedback" class="feedback"></div>
+
+    <h2>📊 Resultados acumulados</h2>
+    <canvas id="resultsChart" width="400" height="200"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
